@@ -1,0 +1,18 @@
+Git is a command to manage your file version. You can use it locally or with a remote server like gitlab or github.
+# Install
+
+    sudo apt install git
+
+# Basic command
+
+To import a repo locally:
+
+   git clone http://WhatYouWant.git
+
+# Links
+
+Git command documentation:
+[https://git-scm.com/docs](https://git-scm.com/docs)
+
+A good tutorial to begin:
+[https://fr.atlassian.com/git/tutorials](https://fr.atlassian.com/git/tutorials)
