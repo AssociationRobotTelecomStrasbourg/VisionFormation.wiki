@@ -16,3 +16,6 @@ Git command documentation:
 
 A good tutorial to begin:
 [https://fr.atlassian.com/git/tutorials](https://fr.atlassian.com/git/tutorials)
+
+Another good tutorial to begin (Shorter than the previous):
+[https://code.tutsplus.com/tutorials/how-to-collaborate-on-github--net-34267](https://code.tutsplus.com/tutorials/how-to-collaborate-on-github--net-34267)
