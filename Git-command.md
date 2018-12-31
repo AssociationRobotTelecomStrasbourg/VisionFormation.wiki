@@ -1,4 +1,5 @@
-Git is a command to manage your file version. You can use it locally or with a remote server like gitlab or github.
+Git is a command to manage your file version. You can use it locally or with a remote server like gitlab or github. Git is used everywhere in companies and laboratories, to understand it can be add in your resume and is valuable in your skills.
+
 # Install
 
     sudo apt install git
