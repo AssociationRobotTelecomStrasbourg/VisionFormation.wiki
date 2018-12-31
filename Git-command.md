@@ -15,8 +15,8 @@ To import a repo locally:
 Git command documentation:
 [https://git-scm.com/docs](https://git-scm.com/docs)
 
-A good tutorial to begin:
-[https://fr.atlassian.com/git/tutorials](https://fr.atlassian.com/git/tutorials)
-
-Another good tutorial to begin (Shorter than the previous):
+A good tutorial to begin to collaborate:
 [https://code.tutsplus.com/tutorials/how-to-collaborate-on-github--net-34267](https://code.tutsplus.com/tutorials/how-to-collaborate-on-github--net-34267)
+
+Another good tutorial to begin with more details:
+[https://fr.atlassian.com/git/tutorials](https://fr.atlassian.com/git/tutorials)
